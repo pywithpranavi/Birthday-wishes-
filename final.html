@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Dev ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- Floating Hearts -->
+    <div id="hearts-container"></div>
+
+
+    <!-- Fireworks -->
+    <canvas id="fireworks"></canvas>
+
+
+    <!-- Music -->
+    <audio id="birthdaySong" loop>
+        <source src="song.mp3" type="audio/mp3">
+    </audio>
+
+
+
+    <div class="memory-page">
+
+
+        <h1>🎂 HAPPY BIRTHDAY DEV ❤️</h1>
+
+
+        <img src="photo4.jpg" class="memory-img">
+
+
+        <h2>You are my favorite person. ❤️</h2>
+
+
+        <p class="memory-text">
+
+            Thank you for coming into my life. Thank you for making me smile. Thank you for choosing me every single day. I hope this birthday becomes as beautiful as you are. ❤️ I Love You Forever ❤️
+
+        </p>
+
+
+
+        <!-- Gift Box -->
+
+        <div id="giftBox" onclick="openGift()">
+
+            <div class="box">
+                🎁
+            </div>
+
+        </div>
+
+
+
+        <!-- Gift Message -->
+
+        <div id="giftMessage">
+
+
+            <h1>🎉 HAPPY BIRTHDAY DEV ❤️</h1>
+
+
+            <h2>To My Favorite Human ❤️</h2>
+
+
+            <p>
+
+                Thank you for loving me.<br><br> Thank you for always standing beside me.<br><br> I hope today brings you as much happiness as you bring into my life every day.<br><br> I Love You More Than Yesterday, But Less Than Tomorrow. ❤️
+
+            </p>
+
+
+            <h2>
+                Forever Yours,<br> Dobi ❤️
+            </h2>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+
+
+    <script>
+        startFireworks();
+
+
+        let song = document.getElementById("birthdaySong");
+
+        song.play();
+
+
+        setInterval(createHeart, 100);
+    </script>
+
+
+</body>
+
+</html>

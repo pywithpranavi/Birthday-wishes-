@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Quiz ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="memory-page">
+
+        <h1>❤️ A Little Quiz For You ❤️</h1>
+
+        <div class="quiz-card">
+
+            <h2>Question 1 💖</h2>
+
+            <p>Who is the most special person in my life?</p>
+
+            <button onclick="correctAnswer()">
+                You ❤️
+            </button>
+
+            <button onclick="wrongAnswer()">
+                Someone else 😜
+            </button>
+
+            <p id="result"></p>
+            <button id="nextBtn" onclick="window.location.href='memory2.html'" style="display:none;">
+Next ❤️
+</button>
+
+        </div>
+
+    </div>
+
+
+    <script>
+        function correctAnswer() {
+
+            document.getElementById("result").innerHTML =
+                "Correct! 🎉❤️ You are my favorite person.";
+
+            document.getElementById("nextBtn").style.display = "inline-block";
+
+        }
+
+
+        function wrongAnswer() {
+
+            document.getElementById("result").innerHTML =
+                "Wrong answer 😜 Try again ❤️";
+
+        }
+    </script>
+
+
+
+</body>
+
+</html>
